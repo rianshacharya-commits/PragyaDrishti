@@ -1,0 +1,6 @@
+{
+  "name": "PragyaDrishti",
+  "description": "PragyaDrishti — Facility Intelligence & Decision Support. Comprehensive operational command center tracking Energy, Water, Waste, Air Quality, Traffic, Parking, Equipment, Safety, Emissions, and Weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

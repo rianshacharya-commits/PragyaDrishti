@@ -1,0 +1,38 @@
+{
+  "entities": {
+    "CampusData": {
+      "title": "Campus Data & Telemetry",
+      "description": "Facility telemetry, campus metrics, and historical logs",
+      "type": "object",
+      "properties": {
+        "campusId": { "type": "string" },
+        "date": { "type": "string" },
+        "data": { "type": "object" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["campusId", "date"]
+    },
+    "TallyFinancial": {
+      "title": "Tally Financial Records",
+      "description": "Sensitive financial intelligence vouchers, ledgers, accounts, and reports",
+      "type": "object",
+      "properties": {
+        "campusId": { "type": "string" },
+        "financialYear": { "type": "string" },
+        "records": { "type": "array" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["campusId", "financialYear"]
+    }
+  },
+  "firestore": {
+    "/campusData/{campusId}": {
+      "schema": "CampusData",
+      "description": "Facility and sensor telemetry data documents"
+    },
+    "/tallyFinancial/{recordId}": {
+      "schema": "TallyFinancial",
+      "description": "Tally accounting and procurement financial documents"
+    }
+  }
+}

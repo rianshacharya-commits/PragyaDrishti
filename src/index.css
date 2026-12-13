@@ -1,0 +1,605 @@
+@import "tailwindcss";
+
+/* -------------------------------------------------------------
+   Enterprise Smart-City & Dynamic Aurora SaaS Theme Animations
+   ------------------------------------------------------------- */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes auroraFlow1 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.22;
+  }
+  33% {
+    transform: translate(40px, -30px) scale(1.15);
+    opacity: 0.35;
+  }
+  66% {
+    transform: translate(-30px, 25px) scale(0.92);
+    opacity: 0.20;
+  }
+}
+
+@keyframes auroraFlow2 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.18;
+  }
+  33% {
+    transform: translate(-35px, 35px) scale(1.12);
+    opacity: 0.30;
+  }
+  66% {
+    transform: translate(30px, -20px) scale(0.88);
+    opacity: 0.15;
+  }
+}
+
+@keyframes auroraFlow3 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.15;
+  }
+  50% {
+    transform: translate(25px, -25px) scale(1.18);
+    opacity: 0.28;
+  }
+}
+
+@keyframes gridScan {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 48px 48px;
+  }
+}
+
+@keyframes floatParticleSlow {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateY(-24px) translateX(12px);
+    opacity: 0.75;
+  }
+}
+
+@keyframes floatParticle {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1);
+    opacity: 0.4;
+  }
+  33% {
+    transform: translateY(-16px) translateX(12px) scale(1.15);
+    opacity: 0.85;
+  }
+  66% {
+    transform: translateY(12px) translateX(-10px) scale(0.9);
+    opacity: 0.45;
+  }
+}
+
+@keyframes heroGlowPulse {
+  0%, 100% {
+    filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.6)) drop-shadow(0 0 20px rgba(245, 208, 97, 0.35));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 30px rgba(245, 208, 97, 0.5));
+    transform: scale(1.005);
+  }
+}
+
+@keyframes energyBeamGlow {
+  0%, 100% {
+    opacity: 0.5;
+    height: 36px;
+  }
+  50% {
+    opacity: 0.95;
+    height: 48px;
+  }
+}
+
+@keyframes radarPulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0.8;
+  }
+}
+
+@keyframes cardEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes splashProgress3s {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes waterWaveFlow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes orbitSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes airParticlesFlow {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-10px) translateX(8px);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.2;
+  }
+}
+
+@keyframes goldParticleDrift1 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate(22px, -32px) scale(1.15);
+    opacity: 0.55;
+  }
+}
+
+@keyframes goldParticleDrift2 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.20;
+  }
+  50% {
+    transform: translate(-26px, 30px) scale(0.9);
+    opacity: 0.50;
+  }
+}
+
+@keyframes goldParticleDrift3 {
+  0%, 100% {
+    transform: translate(0, 0) scale(0.95);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate(20px, 24px) scale(1.12);
+    opacity: 0.45;
+  }
+}
+
+@keyframes goldParticleDrift4 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1.05);
+    opacity: 0.15;
+  }
+  50% {
+    transform: translate(-18px, -20px) scale(0.92);
+    opacity: 0.40;
+  }
+}
+
+@keyframes goldShimmerSweep {
+  0% {
+    transform: translateX(-120%) translateY(-30%) rotate(25deg);
+    opacity: 0.04;
+  }
+  50% {
+    opacity: 0.16;
+  }
+  100% {
+    transform: translateX(220%) translateY(30%) rotate(25deg);
+    opacity: 0.04;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-left {
+  animation: slideLeft 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-right {
+  animation: slideRight 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-aurora-1 {
+  animation: auroraFlow1 18s ease-in-out infinite;
+}
+
+.animate-aurora-2 {
+  animation: auroraFlow2 22s ease-in-out infinite;
+}
+
+.animate-aurora-3 {
+  animation: auroraFlow3 26s ease-in-out infinite;
+}
+
+.animate-grid-scan {
+  animation: gridScan 24s linear infinite;
+}
+
+.animate-card-entrance {
+  animation: cardEntrance 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-splash-progress-3s {
+  animation: splashProgress3s 3.0s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.animate-water-wave {
+  stroke-dasharray: 8 6;
+  animation: waterWaveFlow 2.8s linear infinite;
+}
+
+.animate-orbit-ring {
+  animation: orbitSpinSlow 24s linear infinite;
+}
+
+.animate-air-drift {
+  animation: airParticlesFlow 4s ease-in-out infinite;
+}
+
+.animate-gold-drift-1 {
+  animation: goldParticleDrift1 18s ease-in-out infinite;
+}
+
+.animate-gold-drift-2 {
+  animation: goldParticleDrift2 24s ease-in-out infinite;
+}
+
+.animate-gold-drift-3 {
+  animation: goldParticleDrift3 30s ease-in-out infinite;
+}
+
+.animate-gold-drift-4 {
+  animation: goldParticleDrift4 26s ease-in-out infinite;
+}
+
+.animate-gold-shimmer {
+  animation: goldShimmerSweep 32s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glassmorphism Card System */
+.glass-panel-enterprise {
+  background: rgba(11, 20, 38, 0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  box-shadow: 0 16px 36px -12px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(15, 23, 42, 0.08);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-interactive {
+  background: rgba(11, 20, 38, 0.94);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  box-shadow: 0 16px 36px -12px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(15, 23, 42, 0.08);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(59, 130, 246, 0.35);
+  box-shadow: 0 24px 48px -14px rgba(0, 0, 0, 0.7), 0 0 28px -6px rgba(59, 130, 246, 0.2);
+}
+
+/* Module Semantic Hover Glows */
+.hover-glow-energy:hover {
+  border-color: rgba(245, 158, 11, 0.6);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(245, 158, 11, 0.25);
+}
+
+.hover-glow-water:hover {
+  border-color: rgba(34, 211, 238, 0.6);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(34, 211, 238, 0.25);
+}
+
+.hover-glow-waste:hover {
+  border-color: rgba(34, 197, 94, 0.6);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(34, 197, 94, 0.25);
+}
+
+.hover-glow-air:hover {
+  border-color: rgba(79, 70, 229, 0.6);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(79, 70, 229, 0.25);
+}
+
+.hover-glow-score:hover {
+  border-color: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.7), 0 0 25px -4px rgba(16, 185, 129, 0.25);
+}
+
+/* Subtle gradient edge glow for highlighted cards */
+.glow-edge-blue {
+  position: relative;
+}
+.glow-edge-blue::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.4), rgba(139, 92, 246, 0.3), transparent 70%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Faint contour grid background pattern */
+.bg-smart-grid {
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Premium Dynamic Upper Header Animations */
+@keyframes goldSweep {
+  0% {
+    transform: translateX(-150%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+.animate-gold-sweep {
+  animation: goldSweep 14s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes floatGoldParticle {
+  0%, 100% {
+    transform: translateY(0px) scale(0.9);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-8px) scale(1.15);
+    opacity: 0.85;
+  }
+}
+
+.animate-gold-particle {
+  animation: floatGoldParticle 4s ease-in-out infinite;
+}
+
+/* Wine Red Dashboard Card Animations */
+@keyframes wineShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.animate-wine-shimmer {
+  animation: wineShimmer 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes winePulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(190, 18, 60, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 16px 2px rgba(190, 18, 60, 0.6);
+  }
+}
+
+.animate-wine-pulse {
+  animation: winePulse 3s ease-in-out infinite;
+}
+
+/* Light Floating Levitation Animations for Operational Domains */
+@keyframes floatSlowLight {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-slow-light {
+  animation: floatSlowLight 4.8s ease-in-out infinite;
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(7, 16, 32, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.45);
+}
+
+/* Real-Time Live Graph Animations */
+@keyframes liveStreamPulse {
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+}
+
+@keyframes radarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-live-pulse {
+  animation: liveStreamPulse 2s linear infinite;
+}
+
+/* Eye-Catching Glass Animation for Upper Top Tabs */
+@keyframes glassSheen {
+  0% {
+    transform: translateX(-180%) skewX(-25deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  35% {
+    transform: translateX(280%) skewX(-25deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(280%) skewX(-25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes glassLusterPulse {
+  0%, 100% {
+    box-shadow: 0 4px 16px rgba(212, 175, 55, 0.25), inset 0 1.5px 2px rgba(255, 255, 255, 0.95);
+  }
+  50% {
+    box-shadow: 0 6px 24px rgba(212, 175, 55, 0.45), 0 0 16px rgba(255, 255, 255, 0.7), inset 0 1.5px 3px rgba(255, 255, 255, 1);
+  }
+}
+
+.animate-glass-sheen {
+  animation: glassSheen 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-glass-sheen-delay-1 {
+  animation: glassSheen 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 1s;
+}
+
+.animate-glass-sheen-delay-2 {
+  animation: glassSheen 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 2s;
+}
+
+.animate-glass-sheen-delay-3 {
+  animation: glassSheen 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  animation-delay: 3s;
+}
+
+.glass-pearl-tab {
+  animation: glassLusterPulse 5s ease-in-out infinite;
+}
+
+
